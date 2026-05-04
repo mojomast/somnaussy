@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "somnaussy"
+version = "0.1.0"
+description = "Educational two-process sleep pressure planning library for naps, caffeine, and bedtime feasibility"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Mojomast Tournament"}]
+license = {text = "MIT"}
+keywords = ["sleep", "chronobiology", "caffeine", "nap", "education"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Scientific/Engineering",
+  "Topic :: Home Automation",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
